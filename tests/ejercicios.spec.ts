@@ -1,10 +1,4 @@
 import {test, expect} from '@playwright/test';
-test('leccion01',() => {
-    //Tu código aquí
-    console.log('Hola');
-    expect(1+1).toBe(2);
-});
-
 test('ejercicio 1',() => {
     //Tu código aquí
     const nombreProducto = 'Camiseta';
@@ -15,3 +9,12 @@ test('ejercicio 1',() => {
     expect(productos).toContain(nombreProducto);
     expect(productos.length).toBe(3);
 });
+
+//Ejercicio 2 Funciones
+export function formatearPrecio(precio: number): string {
+    return `$${precio.toFixed(2)}`;
+}
+
+export function calcularIVA(precio: number): number {
+    return precio * 0.21;
+}

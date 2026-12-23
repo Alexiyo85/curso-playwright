@@ -1,1 +1,18 @@
-{}
+{
+  "playwright.config.ts": {
+    "mtime": 1797954628124.3372,
+    "hash": "aea7147cb8b3e8b7101e91d06a5109c6"
+  },
+  "tests/ejercicios.spec.ts": {
+    "mtime": 1798015458217.2969,
+    "hash": "768cac7b9dcb7f44dd3f315dd02a169c"
+  },
+  "tests/lecciones.spec.ts": {
+    "mtime": 1798015458217.369,
+    "hash": "85c9cf9169c2cc2b17f0cdd6a10455ea"
+  },
+  "tests/test.spec.ts": {
+    "mtime": 1798015536406.009,
+    "hash": "4752a7d11f2592b9d2228aa2ea415d1d"
+  }
+}
